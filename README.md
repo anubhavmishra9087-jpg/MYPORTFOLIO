@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Anubhav Mishra — Advanced Portfolio
 
 A responsive, single-page portfolio for Embedded Systems, IoT, Robotics and Cyber Security.
@@ -66,3 +67,6 @@ Then visit `http://localhost:8000`.
 # Portfolio-
 My Portfolio 
 >>>>>>> 13430fe4dcf1ab3a7e71aebfe1935ad80e65da22
+=======
+# newportfolio
+>>>>>>> d219bec28758e4dcf426e45790631eef0c065604
