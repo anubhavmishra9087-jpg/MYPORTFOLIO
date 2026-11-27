@@ -1,0 +1,449 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Anubhav Mishra — Cyber Security, Embedded Systems and IoT Portfolio">
+  <meta name="theme-color" content="#0a1416">
+
+  <title>Anubhav Mishra | Technology Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+  <!-- PAGE LOADER -->
+  <div id="loader">
+    <div class="loader-ring"></div>
+    <p>Initializing Portfolio...</p>
+  </div>
+
+  <!-- HEADER -->
+  <header class="nav">
+    <a href="#home" class="brand">ANUBHAV<span>.</span>MISHRA</a>
+
+    <nav class="links" aria-label="Main navigation">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#github" class="nav-link">GitHub</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" type="button">☰</button>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="circuit-bg"></div>
+
+      <div class="wrap hero-inner">
+
+        <div class="hero-copy reveal">
+          <p class="eyebrow">HELLO, I'M</p>
+
+          <h1>Anubhav<br><span>Mishra</span></h1>
+
+          <h2>
+            
+            Embedded Systems Engineer · IoT Developer
+          </h2>
+
+          <p class="lead">
+            I analyze and mitigate cyber threats while building secure,
+            intelligent systems that connect software, hardware and
+            emerging technologies.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn">Explore Projects →</a>
+            <a href="#contact" class="btn btn-outline">Let's Connect ↗</a>
+          </div>
+
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/your-linkedin-profile"
+               target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+
+            <a href="https://github.com/anubhavmishra9087-jpg"
+               target="_blank" rel="noopener noreferrer" aria-label="GitHub">⌘</a>
+
+            <a href="mailto:anubhavmishra9087@gmail.com" aria-label="Email">@</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="orbital-ring ring-one"></div>
+          <div class="orbital-ring ring-two"></div>
+
+          <div class="profile-frame">
+            <img
+              id="profileImg"
+              src="assets/images/profile/profile.jpg"
+              alt="Anubhav Mishra"
+            >
+            <span class="profile-fallback">
+              Add your<br>photo here
+              <small>profile.jpg</small>
+            </span>
+          </div>
+
+          <div class="floating-chip chip-top">Raspberry pi 4 IoT</div>
+          <div class="floating-chip chip-bottom">C/C++ · Python</div>
+
+          <div class="status-card">
+            <span class="pulse"></span>
+            Building Smart Systems
+          </div>
+        </div>
+
+      </div>
+
+      <div class="scroll-cue">SCROLL ↓</div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+      <div class="wrap">
+
+        <p class="eyebrow reveal">01 — ABOUT ME</p>
+
+        <h2 class="sec-title reveal">
+          Engineering ideas into <span>working systems.</span>
+        </h2>
+
+        <div class="about-grid">
+
+          <div class="about-copy reveal">
+            <p>
+              I am an Electronics and Communication Engineering graduate
+              from Chandigarh Group of Colleges with a strong interest in
+              Cyber Security, Embedded Systems, IoT, Artificial Intelligence
+              and Software Development.
+            </p>
+
+            <p>
+              My approach combines programming, networking, system design
+              and practical problem-solving to build secure, scalable and
+              intelligent technology solutions. I enjoy working on
+              real-world projects that connect software with hardware
+              and modern digital systems.
+            </p>
+
+            <a href="#contact" class="text-link">Let's build something →</a>
+          </div>
+
+          <div class="about-visual reveal">
+            <div class="processor">
+              <div class="processor-core">
+                <img
+                  src="assets/images/profile/profile.jpg"
+                  alt="Anubhav Mishra"
+                  class="profile-img"
+                >
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+      <div class="wrap">
+
+        <p class="eyebrow reveal">02 — FEATURED WORK</p>
+
+        <h2 class="sec-title reveal">
+          Projects that <span>solve problems.</span>
+        </h2>
+
+        <div class="project-grid">
+
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img src="assets/images/projects/fire.jpg" alt="Fire Fighting Robot" loading="lazy">
+              <span>01</span>
+            </div>
+            <div class="project-body">
+              <div class="tags"><b>Arduino</b><b>Robotics</b><b>Sensors</b></div>
+              <h3>Fire Fighting Robot</h3>
+              <p>Autonomous robot concept for flame and smoke detection, navigation and water-pump control.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img src="assets/images/projects/rfid.jpg" alt="Smart RFID Attendance" loading="lazy">
+              <span>02</span>
+            </div>
+            <div class="project-body">
+              <div class="tags"><b>RFID</b><b>Arduino</b><b>IoT</b></div>
+              <h3>Smart RFID Attendance</h3>
+              <p>Attendance logging system using RFID identification, microcontroller programming and display interface.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img src="assets/images/projects/water.jpg" alt="Water Analyzer" loading="lazy">
+              <span>03</span>
+            </div>
+            <div class="project-body">
+              <div class="tags"><b>IoT</b><b>Sensors</b><b>Data Analysis</b></div>
+              <h3>Water Analyzer</h3>
+              <p>IoT-based system designed to monitor and analyze water-quality parameters using sensors.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img src="assets/images/projects/secure.jpg" alt="Secure RF Monitor" loading="lazy">
+              <span>04</span>
+            </div>
+            <div class="project-body">
+              <div class="tags"><b>Security</b><b>Arduino</b><b>IoT</b></div>
+              <h3>Secure RF Monitor</h3>
+              <p>Monitoring and alerting system concept for RFID-enabled environments.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img src="assets/images/projects/connet.jpg" alt="Connect Cybersecurity Platform" loading="lazy">
+              <span>05</span>
+            </div>
+            <div class="project-body">
+              <div class="tags"><b>Cyber Security</b><b>OSINT</b><b>AI</b></div>
+              <h3>Connect</h3>
+              <p>Cybersecurity platform integrating threat intelligence, OSINT, AI-powered analysis and security tools.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img src="assets/images/projects/threat.jpg" alt="Threat Intelligence API" loading="lazy">
+              <span>06</span>
+            </div>
+            <div class="project-body">
+              <div class="tags"><b>Cyber Security</b><b>Threat Intelligence</b><b>API</b></div>
+              <h3>Threat Intelligence API</h3>
+              <p>API-powered platform for IOC lookup, IP and domain reputation, URL analysis and security intelligence.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img src="assets/images/projects/automated.jpg" alt="AI Powered Analysis" loading="lazy">
+              <span>07</span>
+            </div>
+            <div class="project-body">
+              <div class="tags"><b>Artificial Intelligence</b><b>Cyber Security</b><b>Automation</b></div>
+              <h3>AI Powered Analysis</h3>
+              <p>AI-powered cybersecurity analysis concept for data processing, threat detection and actionable insights.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img src="assets/images/projects/smart.jpg" alt="Smart Parking System" loading="lazy">
+              <span>08</span>
+            </div>
+            <div class="project-body">
+              <div class="tags"><b>Arduino</b><b>RFID</b><b>IoT</b></div>
+              <h3>Smart Parking System</h3>
+              <p>Automated parking solution using RFID technology and sensor integration.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="section">
+      <div class="wrap">
+
+        <p class="eyebrow reveal">03 — EXPERIENCE & JOURNEY</p>
+
+        <h2 class="sec-title reveal">
+          Learning, building, <span>evolving.</span>
+        </h2>
+
+        <div class="timeline">
+
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <small>Project Coordinator</small>
+            <h3>Project Coordinator</h3>
+            <p>
+              Coordinated project work and delivered the final pitch on AI,
+              Programming and Big Data. Managed team operations and
+              integrated project deliverables.
+            </p>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <small>Jan 2026 – Present</small>
+            <h3>Embedded Developer</h3>
+            <p>
+              Developing embedded software solutions with involvement in
+              hardware-software integration, firmware development, embedded
+              system design and testing for control applications.
+            </p>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <small>July 2025 – Dec 2025</small>
+            <h3>Research and Development Engineer | Focalyt</h3>
+            <p>
+             Worked on R&D projects involving AI, Robotics, and Embedded Systems, with a focus on technical training, hardware–software integration, and automation.
+            </p>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <small>Jan 2025 – June 2025</small>
+            <h3>Cyber Security Intern | Excellence Technology</h3>
+            <p>
+              Gained hands-on experience in cybersecurity practices and
+              threat analysis. Studied phishing, social engineering and
+              defensive strategies.
+            </p>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <small>2025</small>
+            <h3>B.Tech — ECE</h3>
+            <p>
+              Engineering studies with focus on electronics, embedded
+              systems, VLSI, cybersecurity and networking.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- GITHUB SECTION -->
+    <section id="github" class="section">
+      <div class="wrap">
+
+        <p class="eyebrow reveal">04 — GITHUB</p>
+
+        <div class="github-card reveal">
+          <div>
+            <h2>Building in public, <span>one project at a time.</span></h2>
+            <p>Explore my work in embedded systems, IoT and cybersecurity.</p>
+          </div>
+
+          <a
+            class="btn"
+            href="https://github.com/anubhavmishra9087-jpg"
+            target="_blank"
+            rel="noopener noreferrer"
+          >View GitHub →</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="wrap">
+
+        <p class="eyebrow reveal">05 — CONTACT</p>
+
+        <h2 class="sec-title reveal">
+          Let's build the <span>future.</span>
+        </h2>
+
+        <div class="contact-grid">
+
+          <div class="contact-copy reveal">
+            <p>
+              Have a project, internship opportunity or collaboration idea?
+              Send a message and let's discuss it.
+            </p>
+
+            <div class="contact-links">
+              <a href="mailto:anubhavmishra9087@gmail.com">
+                Email: anubhavmishra9087@gmail.com
+              </a>
+
+              <a href="mailto:anubhavmishra12356@gmail.com">
+                Email: anubhavmishra12356@gmail.com
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/your-linkedin-profile"
+                target="_blank"
+                rel="noopener noreferrer"
+              >LinkedIn Profile ↗</a>
+
+              <a
+                href="https://github.com/anubhavmishra9087-jpg"
+                target="_blank"
+                rel="noopener noreferrer"
+              >GitHub Profile ↗</a>
+            </div>
+          </div>
+
+          <form
+            id="contactForm"
+            class="contact-form"
+            action="https://formspree.io/f/xppayaap"
+            method="POST"
+          >
+            <input type="text" name="name" placeholder="Your Name" autocomplete="name" required>
+
+            <input type="email" name="email" placeholder="Your Email" autocomplete="email" required>
+
+            <input type="text" name="subject" placeholder="Subject" required>
+
+            <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+
+            <button class="btn" type="submit">Send Message ↗</button>
+
+            <p id="formStatus" class="form-status" aria-live="polite"></p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- THEME SELECTOR -->
+  <div class="theme-dock" aria-label="Choose website colour theme">
+    <button type="button" data-pick="dark" aria-label="Midnight theme" aria-pressed="true"></button>
+    <button type="button" data-pick="light" aria-label="Light theme" aria-pressed="false"></button>
+    <button type="button" data-pick="ocean" aria-label="Ocean theme" aria-pressed="false"></button>
+    <button type="button" data-pick="violet" aria-label="Violet theme" aria-pressed="false"></button>
+    <button type="button" data-pick="sunset" aria-label="Sunset theme" aria-pressed="false"></button>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>© 2026 Anubhav Mishra</span>
+    <span>Designed & Built with care</span>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
